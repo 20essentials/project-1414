@@ -25,6 +25,7 @@ import { PowerOffSlideDemo } from "@/components/smoothui/power-off-slide/power-o
 import { PriceFlowDemo } from "@/components/smoothui/price-flow/price-flow-demo";
 import { ReviewsCarouselDemo } from "@/components/smoothui/reviews-carousel/reviews-carousel-demo";
 import SelectDemo from "@/components/smoothui/select/select-demo";
+import { SwitchboardCardDemo } from "@/components/smoothui/switchboard-card/switchboard-card-demo";
 import type { ComponentType } from "react";
 
 export const components: {
@@ -166,5 +167,10 @@ export const components: {
     title: "Select",
     Component: SelectDemo,
     url: "https://smoothui.dev/docs/primitives/select",
+  },
+  {
+    title: "Switchboard Card",
+    Component: SwitchboardCardDemo,
+    url: "https://smoothui.dev/docs/components/switchboard-card",
   },
 ];

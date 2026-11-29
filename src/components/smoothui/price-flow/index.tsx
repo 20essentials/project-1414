@@ -14,7 +14,7 @@ const animateDigit = (
   prevElement: HTMLElement | null,
   nextElement: HTMLElement | null,
   isIncreasing: boolean,
-  onEnd?: () => void
+  onEnd?: () => void,
 ) => {
   if (prevElement === null || nextElement === null) {
     onEnd?.();
