@@ -24,6 +24,7 @@ import { InteractiveImageSelectorDemo } from "@/components/smoothui/interactive-
 import { PowerOffSlideDemo } from "@/components/smoothui/power-off-slide/power-off-slide-demo";
 import { PriceFlowDemo } from "@/components/smoothui/price-flow/price-flow-demo";
 import { ReviewsCarouselDemo } from "@/components/smoothui/reviews-carousel/reviews-carousel-demo";
+import { RichPopoverDemo } from "@/components/smoothui/rich-popover/rich-popover-demo";
 import SelectDemo from "@/components/smoothui/select/select-demo";
 import { SwitchboardCardDemo } from "@/components/smoothui/switchboard-card/switchboard-card-demo";
 import type { ComponentType } from "react";
@@ -162,6 +163,11 @@ export const components: {
     title: "Reviews Carousel",
     Component: ReviewsCarouselDemo,
     url: "https://smoothui.dev/docs/components/reviews-carousel",
+  },
+  {
+    title: "Rich Popover",
+    Component: RichPopoverDemo,
+    url: "https://smoothui.dev/docs/components/rich-popover",
   },
   {
     title: "Select",
