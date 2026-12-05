@@ -26,6 +26,7 @@ import { PriceFlowDemo } from "@/components/smoothui/price-flow/price-flow-demo"
 import { ReviewsCarouselDemo } from "@/components/smoothui/reviews-carousel/reviews-carousel-demo";
 import { RichPopoverDemo } from "@/components/smoothui/rich-popover/rich-popover-demo";
 import SelectDemo from "@/components/smoothui/select/select-demo";
+import { SiriOrbDemo } from "@/components/smoothui/siri-orb/siri-orb-demo";
 import { SwitchboardCardDemo } from "@/components/smoothui/switchboard-card/switchboard-card-demo";
 import type { ComponentType } from "react";
 
@@ -173,6 +174,11 @@ export const components: {
     title: "Select",
     Component: SelectDemo,
     url: "https://smoothui.dev/docs/primitives/select",
+  },
+  {
+    title: "Siri Orb",
+    Component: SiriOrbDemo,
+    url: "https://smoothui.dev/docs/components/siri-orb",
   },
   {
     title: "Switchboard Card",
