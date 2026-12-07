@@ -28,6 +28,7 @@ import { RichPopoverDemo } from "@/components/smoothui/rich-popover/rich-popover
 import SelectDemo from "@/components/smoothui/select/select-demo";
 import { SiriOrbDemo } from "@/components/smoothui/siri-orb/siri-orb-demo";
 import { SwitchboardCardDemo } from "@/components/smoothui/switchboard-card/switchboard-card-demo";
+import { TypewriterTextDemo } from "@/components/smoothui/typewriter-text/typewriter-text-demo";
 import type { ComponentType } from "react";
 
 export const components: {
@@ -184,5 +185,10 @@ export const components: {
     title: "Switchboard Card",
     Component: SwitchboardCardDemo,
     url: "https://smoothui.dev/docs/components/switchboard-card",
+  },
+  {
+    title: "Typewriter Text",
+    Component: TypewriterTextDemo,
+    url: "https://smoothui.dev/docs/components/typewriter-text",
   },
 ];
