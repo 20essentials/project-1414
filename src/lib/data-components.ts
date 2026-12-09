@@ -1,5 +1,6 @@
 import { AIBranchDemo } from "@/components/smoothui/ai-branch/ai-branch-demo";
 import AgentAvatars from "@/components/smoothui/agent-avatar/agent-avatars";
+import { AnimatedAvatarGroupDemo } from "@/components/smoothui/animated-avatar-group/animated-avatar-group-demo";
 import { AnimatedOTPInputDemo } from "@/components/smoothui/animated-o-t-p-input/animated-o-t-p-input-demo";
 import { AnimatedProgressBarDemo } from "@/components/smoothui/animated-progress-bar/animated-progress-bar-demo";
 import AnimatedToggleDemo from "@/components/smoothui/animated-toggle/animated-toggle-demo";
@@ -40,6 +41,11 @@ export const components: {
     title: "AI Branch",
     Component: AIBranchDemo,
     url: "https://smoothui.dev/docs/components/ai-branch",
+  },
+  {
+    title: "Animated Avatar Group",
+    Component: AnimatedAvatarGroupDemo,
+    url: "https://smoothui.dev/docs/components/animated-avatar-group",
   },
   {
     title: "Animated OTP Input",
