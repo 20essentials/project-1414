@@ -3,6 +3,7 @@ import AgentAvatars from "@/components/smoothui/agent-avatar/agent-avatars";
 import { AnimatedAvatarGroupDemo } from "@/components/smoothui/animated-avatar-group/animated-avatar-group-demo";
 import { AnimatedOTPInputDemo } from "@/components/smoothui/animated-o-t-p-input/animated-o-t-p-input-demo";
 import { AnimatedProgressBarDemo } from "@/components/smoothui/animated-progress-bar/animated-progress-bar-demo";
+import { AnimatedStepperDemo } from "@/components/smoothui/animated-stepper/animated-stepper-demo";
 import AnimatedToggleDemo from "@/components/smoothui/animated-toggle/animated-toggle-demo";
 import AnimatedTooltipDemo from "@/components/smoothui/animated-tooltip/animated-tooltip-demo";
 import { AppDownloadStackDemo } from "@/components/smoothui/app-download-stack/app-download-stack-demo";
@@ -56,6 +57,11 @@ export const components: {
     title: "Animated Progress Bar",
     Component: AnimatedProgressBarDemo,
     url: "https://smoothui.dev/docs/components/animated-progress-bar",
+  },
+  {
+    title: "Animated Stepper",
+    Component: AnimatedStepperDemo,
+    url: "https://smoothui.dev/docs/components/animated-stepper",
   },
   {
     title: "Animated Toggle",
