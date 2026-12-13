@@ -16,6 +16,7 @@ import ClipCornersButtonDemo from "@/components/smoothui/clip-corners-button/cli
 import CountBadgeDemo from "@/components/smoothui/count-badge/count-badge-demo";
 import { CursorFollowDemo } from "@/components/smoothui/cursor-follow/cursor-follow-demo";
 import CountryPickerDemo from "@/components/smoothui/country-picker/country-picker-demo";
+import ComboboxDemo from "@/components/smoothui/combobox/combobox-demo";
 import DigitRollDemo from "@/components/smoothui/digit-roll/digit-roll-demo";
 import { DialogDemo } from "@/components/smoothui/dialog/dialog-demo";
 import { DynamicIslandDemo } from "@/components/smoothui/dynamic-island/dynamic-island-demo";
@@ -127,6 +128,11 @@ export const components: {
     title: "Country Picker",
     Component: CountryPickerDemo,
     url: "https://smoothui.dev/docs/components/country-picker",
+  },
+  {
+    title: "Combobox",
+    Component: ComboboxDemo,
+    url: "https://smoothui.dev/docs/primitives/combobox",
   },
   {
     title: "Digit Roll",
