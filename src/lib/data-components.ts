@@ -20,6 +20,7 @@ import ComboboxDemo from "@/components/smoothui/combobox/combobox-demo";
 import DigitRollDemo from "@/components/smoothui/digit-roll/digit-roll-demo";
 import { DialogDemo } from "@/components/smoothui/dialog/dialog-demo";
 import { DynamicIslandDemo } from "@/components/smoothui/dynamic-island/dynamic-island-demo";
+import { ExposureSliderDemo } from "@/components/smoothui/exposure-slider/exposure-slider-demo";
 import { GitHubStarsAnimationDemo } from "@/components/smoothui/github-stars-animation/github-stars-animation-demo";
 import GlowHoverCardDemo from "@/components/smoothui/glow-hover-card/glow-hover-card-demo";
 import { InfiniteSliderDemo } from "@/components/smoothui/infinite-slider/infinite-slider-demo";
@@ -38,6 +39,7 @@ export const components: {
   title: string;
   Component: ComponentType;
   url: string;
+  columnSpan?: 1 | 2;
 }[] = [
   {
     title: "AI Branch",
@@ -63,6 +65,7 @@ export const components: {
     title: "Animated Stepper",
     Component: AnimatedStepperDemo,
     url: "https://smoothui.dev/docs/components/animated-stepper",
+    columnSpan: 2,
   },
   {
     title: "Animated Toggle",
@@ -83,6 +86,7 @@ export const components: {
     title: "Apple Invites",
     Component: AppleInvitesDemo,
     url: "https://smoothui.dev/docs/components/apple-invites",
+    columnSpan: 2,
   },
   {
     title: "Basic Accordion",
@@ -150,6 +154,11 @@ export const components: {
     url: "https://smoothui.dev/docs/components/dynamic-island",
   },
   {
+    title: "Exposure Slider",
+    Component: ExposureSliderDemo,
+    url: "https://smoothui.dev/docs/components/exposure-slider",
+  },
+  {
     title: "GitHub Stars Animation",
     Component: GitHubStarsAnimationDemo,
     url: "https://smoothui.dev/docs/components/github-stars-animation",
@@ -203,6 +212,7 @@ export const components: {
     title: "Switchboard Card",
     Component: SwitchboardCardDemo,
     url: "https://smoothui.dev/docs/components/switchboard-card",
+    columnSpan: 2,
   },
   {
     title: "Typewriter Text",

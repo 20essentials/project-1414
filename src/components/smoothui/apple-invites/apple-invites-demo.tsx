@@ -16,7 +16,7 @@ const AppleInvitesDemo = ({
   events = defaultInviteEvents,
 }: AppleInvitesDemoProps) => (
   <div
-    className="flex w-full flex-col items-center justify-center"
+    className="flex w-full flex-col items-center justify-center overflow-hidden"
     style={{ height: cardWidth * aspectRatio }}
   >
     <AppleInvites

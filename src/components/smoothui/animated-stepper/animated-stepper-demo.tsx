@@ -36,7 +36,7 @@ export function AnimatedStepperDemo({
         className,
       )}
     >
-      <div className="w-full max-w-md p-8">
+      <div className="w-full p-4">
         <AnimatedStepper
           allowClickNavigation={allowClickNavigation}
           currentStep={currentStep}
