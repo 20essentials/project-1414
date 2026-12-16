@@ -5,8 +5,9 @@ import { inter } from "@/lib/fonts";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "",
-  description: "",
+  title: "SmoothUI Components",
+  description:
+    "Explore a curated gallery of beautifully animated React components from SmoothUI.",
   icons: {
     icon: "/assets/favicon.webp",
   },
