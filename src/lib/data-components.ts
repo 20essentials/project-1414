@@ -26,6 +26,7 @@ import GlowHoverCardDemo from "@/components/smoothui/glow-hover-card/glow-hover-
 import { InfiniteSliderDemo } from "@/components/smoothui/infinite-slider/infinite-slider-demo";
 import { InteractiveImageSelectorDemo } from "@/components/smoothui/interactive-image-selector/interactive-image-selector-demo";
 import { JobListingComponentDemo } from "@/components/smoothui/job-listing-component/job-listing-component-demo";
+import { NumberFlowDemo } from "@/components/smoothui/number-flow/number-flow-demo";
 import { PowerOffSlideDemo } from "@/components/smoothui/power-off-slide/power-off-slide-demo";
 import { PriceFlowDemo } from "@/components/smoothui/price-flow/price-flow-demo";
 import { ReviewsCarouselDemo } from "@/components/smoothui/reviews-carousel/reviews-carousel-demo";
@@ -183,6 +184,11 @@ export const components: {
     title: "Job Listing Component",
     Component: JobListingComponentDemo,
     url: "https://smoothui.dev/docs/components/job-listing-component",
+  },
+  {
+    title: "Number Flow",
+    Component: NumberFlowDemo,
+    url: "https://smoothui.dev/docs/components/number-flow",
   },
   {
     title: "Power Off Slide",
