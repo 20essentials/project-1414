@@ -23,6 +23,7 @@ import { DynamicIslandDemo } from "@/components/smoothui/dynamic-island/dynamic-
 import { ExposureSliderDemo } from "@/components/smoothui/exposure-slider/exposure-slider-demo";
 import { GitHubStarsAnimationDemo } from "@/components/smoothui/github-stars-animation/github-stars-animation-demo";
 import GlowHoverCardDemo from "@/components/smoothui/glow-hover-card/glow-hover-card-demo";
+import { GridLoaderDemo } from "@/components/smoothui/grid-loader/grid-loader-demo";
 import { InfiniteSliderDemo } from "@/components/smoothui/infinite-slider/infinite-slider-demo";
 import { InteractiveImageSelectorDemo } from "@/components/smoothui/interactive-image-selector/interactive-image-selector-demo";
 import { JobListingComponentDemo } from "@/components/smoothui/job-listing-component/job-listing-component-demo";
@@ -169,6 +170,11 @@ export const components: {
     title: "Glow Hover Cards",
     Component: GlowHoverCardDemo,
     url: "https://smoothui.dev/docs/components/glow-hover-card",
+  },
+  {
+    title: "Grid Loader",
+    Component: GridLoaderDemo,
+    url: "https://smoothui.dev/docs/components/grid-loader",
   },
   {
     title: "Infinite Slider",
