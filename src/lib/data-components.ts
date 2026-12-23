@@ -30,6 +30,7 @@ import { JobListingComponentDemo } from "@/components/smoothui/job-listing-compo
 import { NumberFlowDemo } from "@/components/smoothui/number-flow/number-flow-demo";
 import { PowerOffSlideDemo } from "@/components/smoothui/power-off-slide/power-off-slide-demo";
 import { PriceFlowDemo } from "@/components/smoothui/price-flow/price-flow-demo";
+import { ProductCardDemo } from "@/components/smoothui/product-card/product-card-demo";
 import { ReviewsCarouselDemo } from "@/components/smoothui/reviews-carousel/reviews-carousel-demo";
 import { RichPopoverDemo } from "@/components/smoothui/rich-popover/rich-popover-demo";
 import SelectDemo from "@/components/smoothui/select/select-demo";
@@ -205,6 +206,11 @@ export const components: {
     title: "Price Flow",
     Component: PriceFlowDemo,
     url: "https://smoothui.dev/docs/components/price-flow",
+  },
+  {
+    title: "Product Card",
+    Component: ProductCardDemo,
+    url: "https://smoothui.dev/docs/components/product-card",
   },
   {
     title: "Reviews Carousel",
