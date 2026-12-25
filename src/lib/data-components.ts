@@ -35,6 +35,7 @@ import { ReviewsCarouselDemo } from "@/components/smoothui/reviews-carousel/revi
 import { RichPopoverDemo } from "@/components/smoothui/rich-popover/rich-popover-demo";
 import SelectDemo from "@/components/smoothui/select/select-demo";
 import { SiriOrbDemo } from "@/components/smoothui/siri-orb/siri-orb-demo";
+import { ScrambleHoverDemo } from "@/components/smoothui/scramble-hover/scramble-hover-demo";
 import { SwitchboardCardDemo } from "@/components/smoothui/switchboard-card/switchboard-card-demo";
 import { TypewriterTextDemo } from "@/components/smoothui/typewriter-text/typewriter-text-demo";
 import type { ComponentType } from "react";
@@ -231,6 +232,11 @@ export const components: {
     title: "Siri Orb",
     Component: SiriOrbDemo,
     url: "https://smoothui.dev/docs/components/siri-orb",
+  },
+  {
+    title: "Scramble Hover",
+    Component: ScrambleHoverDemo,
+    url: "https://smoothui.dev/docs/components/scramble-hover",
   },
   {
     title: "Switchboard Card",
