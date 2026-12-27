@@ -94,6 +94,20 @@
   --color-success-foreground: var(--success-foreground);
   --color-warning: var(--warning);
   --color-warning-foreground: var(--warning-foreground);
+  --color-brand-action-ink: var(--brand-action-ink, oklch(0.16 0 0));
+  --color-scan-core: var(--scan-core, oklch(0.625565 0.19334 23.02607));
+  --color-scan-glow: var(--scan-glow, oklch(0.7128 0.164615 20.81758));
+  --color-scan-mid: var(--scan-mid, oklch(0.843381 0.073251 18.71675));
+  --color-scan-tail: var(--scan-tail, oklch(0.913253 0.041373 17.93498));
+  --color-chart-6: var(--chart-6);
+  --sui-panel-radius: var(--sui-panel-radius);
+  --sui-control-xs: var(--sui-control-xs);
+  --sui-control-sm: var(--sui-control-sm);
+  --sui-control-lg: var(--sui-control-lg);
+  --sui-control: var(--sui-control);
+  --sui-badge-sm: var(--sui-badge-sm);
+  --sui-badge: var(--sui-badge);
+  --color-sui-action-shadow: var(--sui-action-shadow);
 }
 
 :root {
@@ -164,6 +178,17 @@
   --success-foreground: oklch(0.16 0 0);
   --warning: oklch(0.77 0.16 75);
   --warning-foreground: oklch(0.16 0 0);
+  --sui-action-shadow:
+    inset 0 1px 0 var(--color-btn-sheen), 0 1px 1px oklch(0 0 0 / 0.06),
+    0 2px 4px oklch(0 0 0 / 0.05);
+  --sui-badge: 1.25rem;
+  --sui-badge-sm: 1rem;
+  --sui-control: 2.5rem;
+  --sui-control-lg: 2.75rem;
+  --sui-control-sm: 2.25rem;
+  --sui-control-xs: 1.75rem;
+  --sui-panel-radius: calc(var(--radius, 0.625rem) + 2px);
+  --chart-6: oklch(0.5 0.09 140);
 }
 
 .dark {
@@ -232,6 +257,7 @@
   --success-foreground: oklch(0.2 0 0);
   --warning: oklch(0.8 0.15 75);
   --warning-foreground: oklch(0.2 0 0);
+  --chart-6: oklch(0.9 0.12 125);
 }
 
 @layer base {
@@ -315,7 +341,7 @@
   --input: oklch(1 0 0 / 0.16);
   --muted: var(--overlay-raised);
   --muted-foreground: oklch(0.82 0 0);
-  --overlay: oklch(0.4 0 0);
+  --overlay: var(--color-smooth-950);
   --overlay-fg: oklch(0.97 0 0);
   --overlay-raised: oklch(0.47 0 0);
   --popover: var(--overlay);
@@ -361,6 +387,14 @@
       0 0 0 1px oklch(0 0 0 / 0.5),
       0 16px 32px -8px oklch(0 0 0 / 0.6);
   }
+  &:is(.dark *) {
+    --overlay: var(--color-smooth-200);
+    --overlay-raised: var(--color-smooth-300);
+    box-shadow:
+      inset 0 1px 0 oklch(1 0 0 / 0.08),
+      0 0 0 1px oklch(0 0 0 / 0.5),
+      0 16px 32px -8px oklch(0 0 0 / 0.6);
+  }
 }
 
 .masonry-grid {
@@ -397,4 +431,59 @@
 
 .masonry-viewport[data-dragging="true"] * {
   cursor: grabbing;
+}
+:where(.dark:not(:root)) {
+  --color-amber: var(--amber);
+  --color-amber-fg: var(--amber-fg);
+  --color-amber-hover: var(--amber-hover);
+  --color-amber-ink: var(--amber-ink);
+  --color-blue: var(--blue);
+  --color-blue-fg: var(--blue-fg);
+  --color-blue-hover: var(--blue-hover);
+  --color-blue-ink: var(--blue-ink);
+  --color-brand-ink: var(--brand-ink);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+  --color-destructive-fg: var(--destructive-fg);
+  --color-destructive-ink: var(--destructive-ink);
+  --color-green: var(--green);
+  --color-green-fg: var(--green-fg);
+  --color-green-hover: var(--green-hover);
+  --color-green-ink: var(--green-ink);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-thumb: var(--thumb);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-smooth-50: var(--smooth-50);
+  --color-smooth-100: var(--smooth-100);
+  --color-smooth-200: var(--smooth-200);
+  --color-smooth-300: var(--smooth-300);
+  --color-smooth-400: var(--smooth-400);
+  --color-smooth-500: var(--smooth-500);
+  --color-smooth-600: var(--smooth-600);
+  --color-smooth-700: var(--smooth-700);
+  --color-smooth-800: var(--smooth-800);
+  --color-smooth-900: var(--smooth-900);
+  --color-smooth-950: var(--smooth-950);
+  --color-smooth-1000: var(--smooth-1000);
+  --color-background: var(--background);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-destructive: var(--destructive);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-popover: var(--popover);
+  --color-primary: var(--primary);
+  --color-destructive-hover: var(
+    --destructive-hover,
+    color-mix(in oklab, var(--color-destructive) 85%, black)
+  );
 }

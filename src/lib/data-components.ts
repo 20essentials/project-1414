@@ -21,6 +21,7 @@ import DigitRollDemo from "@/components/smoothui/digit-roll/digit-roll-demo";
 import { DialogDemo } from "@/components/smoothui/dialog/dialog-demo";
 import { DynamicIslandDemo } from "@/components/smoothui/dynamic-island/dynamic-island-demo";
 import { ExposureSliderDemo } from "@/components/smoothui/exposure-slider/exposure-slider-demo";
+import { FigmaCommentDemo } from "@/components/smoothui/figma-comment/figma-comment-demo";
 import { GitHubStarsAnimationDemo } from "@/components/smoothui/github-stars-animation/github-stars-animation-demo";
 import GlowHoverCardDemo from "@/components/smoothui/glow-hover-card/glow-hover-card-demo";
 import { GridLoaderDemo } from "@/components/smoothui/grid-loader/grid-loader-demo";
@@ -162,6 +163,11 @@ export const components: {
     title: "Exposure Slider",
     Component: ExposureSliderDemo,
     url: "https://smoothui.dev/docs/components/exposure-slider",
+  },
+  {
+    title: "Figma Comment",
+    Component: FigmaCommentDemo,
+    url: "https://smoothui.dev/docs/components/figma-comment",
   },
   {
     title: "GitHub Stars Animation",
