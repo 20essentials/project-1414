@@ -1,6 +1,7 @@
 import { AIBranchDemo } from "@/components/smoothui/ai-branch/ai-branch-demo";
 import AgentAvatars from "@/components/smoothui/agent-avatar/agent-avatars";
 import { AnimatedAvatarGroupDemo } from "@/components/smoothui/animated-avatar-group/animated-avatar-group-demo";
+import AnimatedFileUploadDemo from "@/components/smoothui/animated-file-upload/animated-file-upload-demo";
 import { AnimatedOTPInputDemo } from "@/components/smoothui/animated-o-t-p-input/animated-o-t-p-input-demo";
 import { AnimatedProgressBarDemo } from "@/components/smoothui/animated-progress-bar/animated-progress-bar-demo";
 import { AnimatedStepperDemo } from "@/components/smoothui/animated-stepper/animated-stepper-demo";
@@ -56,6 +57,11 @@ export const components: {
     title: "Animated Avatar Group",
     Component: AnimatedAvatarGroupDemo,
     url: "https://smoothui.dev/docs/components/animated-avatar-group",
+  },
+  {
+    title: "Animated File Upload",
+    Component: AnimatedFileUploadDemo,
+    url: "https://smoothui.dev/docs/components/animated-file-upload",
   },
   {
     title: "Animated OTP Input",
