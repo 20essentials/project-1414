@@ -5,6 +5,7 @@ import AnimatedFileUploadDemo from "@/components/smoothui/animated-file-upload/a
 import { AnimatedOTPInputDemo } from "@/components/smoothui/animated-o-t-p-input/animated-o-t-p-input-demo";
 import { AnimatedProgressBarDemo } from "@/components/smoothui/animated-progress-bar/animated-progress-bar-demo";
 import { AnimatedStepperDemo } from "@/components/smoothui/animated-stepper/animated-stepper-demo";
+import { AnimatedTagsDemo } from "@/components/smoothui/animated-tags/animated-tags-demo";
 import AnimatedToggleDemo from "@/components/smoothui/animated-toggle/animated-toggle-demo";
 import AnimatedTooltipDemo from "@/components/smoothui/animated-tooltip/animated-tooltip-demo";
 import { AppDownloadStackDemo } from "@/components/smoothui/app-download-stack/app-download-stack-demo";
@@ -78,6 +79,11 @@ export const components: {
     Component: AnimatedStepperDemo,
     url: "https://smoothui.dev/docs/components/animated-stepper",
     columnSpan: 2,
+  },
+  {
+    title: "Animated Tags",
+    Component: AnimatedTagsDemo,
+    url: "https://smoothui.dev/docs/components/animated-tags",
   },
   {
     title: "Animated Toggle",

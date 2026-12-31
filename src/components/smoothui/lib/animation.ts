@@ -1,7 +1,7 @@
 import { type RefObject, useEffect, useState } from "react";
 
-export type { SpringTier } from "./springs";
-export { exitFallbackMs, spring } from "./springs";
+export type { SpringTier } from "@/components/smoothui/lib/springs";
+export { exitFallbackMs, spring } from "@/components/smoothui/lib/springs";
 
 /** @deprecated Prefer `spring.moderate` — kept for existing call sites */
 export const SPRING_DEFAULT = {
